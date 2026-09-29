@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FBC2EB,100:A6C1EE&height=230&section=header&text=Raduni%20Thesanya%20%F0%9F%91%8B&fontSize=42&fontColor=4A2545&fontAlignY=38&desc=Software%20Developer%20%7C%20Java%20%26%20Full-Stack%20%7C%20AI%20%26%20ML%20Learner&descAlignY=62&descSize=16&animation=fadeIn" width="100%"/>
-
-<a href="https://radun111.github.io"><img src="https://radun111.github.io/images/avatar.png" width="190" alt="Drawing of Raduni"/></a>
+<img src="banner.svg" width="100%" alt="Raduni Thesanya, Software Developer"/>
 
 <img src="https://readme-typing-svg.demolab.com/?lines=Building+real+systems+for+real+people;Java+%E2%80%A2+Spring+Boot+%E2%80%A2+Next.js+%E2%80%A2+Supabase;Currently+learning+AI+%26+Machine+Learning;Let's+build+something+beautiful+together+%E2%9C%A8&font=Fira%20Code&center=true&width=560&height=45&color=B24592&vCenter=true&size=18&pause=1200"/>
 
@@ -166,4 +164,4 @@ I'm always open to collaborating on projects, chatting about clean code, or talk
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:A6C1EE,100:FBC2EB&height=120&section=footer" width="100%"/>
+<img src="footer.svg" width="100%"/>

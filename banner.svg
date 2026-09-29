@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <defs>
+    <linearGradient id="g" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#FBC2EB"/><stop offset="1" stop-color="#A6C1EE"/>
+    </linearGradient>
+    <linearGradient id="g2" x1="0" x2="1" y1="0" y2="0">
+      <stop offset="0" stop-color="#F7A8DC" stop-opacity=".55"/><stop offset="1" stop-color="#C7B3F2" stop-opacity=".55"/>
+    </linearGradient>
+  </defs>
+  <path d="M0 0H1200V200C1080 240 960 250 820 222C680 194 560 160 400 188C250 214 120 238 0 214Z" fill="url(#g2)"/>
+  <path d="M0 0H1200V178C1070 214 950 226 810 200C670 174 550 140 400 166C250 192 120 214 0 190Z" fill="url(#g)"/>
+  <g fill="#fff" opacity=".85">
+    <path d="M110 58l4 14 14 4-14 4-4 14-4-14-14-4 14-4z"/>
+    <path d="M1080 44l3 10 10 3-10 3-3 10-3-10-10-3 10-3z"/>
+    <path d="M1010 140l2.5 8 8 2.5-8 2.5-2.5 8-2.5-8-8-2.5 8-2.5z"/>
+    <circle cx="190" cy="140" r="4"/><circle cx="960" cy="70" r="3"/>
+  </g>
+  <text x="600" y="100" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="54" font-weight="800" fill="#4A2545" letter-spacing="1">Raduni Thesanya</text>
+  <text x="600" y="146" text-anchor="middle" font-family="'Segoe UI','Helvetica Neue',Arial,sans-serif" font-size="20" font-weight="600" fill="#6B4664" letter-spacing="2">SOFTWARE DEVELOPER  ·  JAVA &amp; FULL-STACK  ·  AI &amp; ML LEARNER</text>
+</svg>
