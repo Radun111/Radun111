@@ -84,6 +84,19 @@ JavaFX desktop app where students register for courses and view grades, and admi
 <br/><sub>📂 <a href="https://github.com/Radun111/coursework">Code</a></sub>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<a href="https://github.com/Radun111/pretty-desk"><img src="https://radun111.github.io/images/prettydesk-1.jpg" alt="Pretty Desk widgets on a pastel wallpaper"/></a>
+<h3>🌷 Pretty Desk</h3>
+An aesthetic desktop widget app for Windows: a clock, calendar, to-do list, focus timer, notes, affirmations and photo box, in colour themes that can follow your wallpaper. Installs from a setup file and updates itself from GitHub Releases.
+<br/><br/>
+<img src="https://img.shields.io/badge/Electron-4A2545?style=flat-square&logo=electron&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-E75480?style=flat-square&logo=javascript&logoColor=white"/>
+<img src="https://img.shields.io/badge/HTML_&_CSS-6B8FD6?style=flat-square&logo=html5&logoColor=white"/>
+<img src="https://img.shields.io/badge/Windows-5E9E7A?style=flat-square&logo=windows&logoColor=white"/>
+<br/><sub>📂 <a href="https://github.com/Radun111/pretty-desk">Code</a> · <a href="https://github.com/Radun111/pretty-desk/releases">Download</a></sub>
+</td>
+</tr>
 </table>
 
 <p align="center"><a href="https://radun111.github.io/#projects"><b>✨ See all projects and screenshots on my portfolio →</b></a></p>
